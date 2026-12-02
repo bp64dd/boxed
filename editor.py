@@ -2,6 +2,7 @@ import pygame
 from tkinter import filedialog, messagebox
 
 pygame.init()
+messagebox.showwarning("", "This level editor is outdated, you should use editor2.py. This editor will be removed in the next major release")
 
 # Sprites constants
 P_LEFT_SPRITE = pygame.image.load("sprites/pidleleft.png")
