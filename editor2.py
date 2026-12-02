@@ -6,10 +6,11 @@ from tkinter import filedialog as fd
 TILE_SIZE = 32
 GRID_WIDTH = 25
 GRID_HEIGHT = 18
+APP_TITLE = "Boxed Level Editor 2"
 
 root = tk.Tk()
 root.geometry("800x670")
-root.title("Boxed Level Editor 2 - <new>")
+root.title(APP_TITLE + " - <new>")
 root.resizable(False, False)
 root.iconbitmap("sprites/icon-editor.ico")
 
@@ -55,6 +56,7 @@ def load_level():
         with open(filename, "r") as f:
             MAP = [line.strip() for line in f.readlines()]
             redraw()
+            root.title(APP_TITLE + " - " + filename)
     except Exception as e:
         msb.showerror("Pay attention!", f"Cannot open this level. '{e}'")
 
@@ -65,6 +67,7 @@ def save_level():
             with open(filename, "w") as f:
                 for line in MAP:
                     f.write(line + "\n")
+                root.title(APP_TITLE + " - " + filename)
         except Exception as e:
             msb.showerror("Pay attention!", f"Cannot save this level. '{e}'")
 
@@ -77,6 +80,8 @@ def new_level():
     elif a is False:
         MAP = NEW_MAP.copy()
         redraw()
+    if a is True or a is False:
+        root.title(APP_TITLE + " - <new>")
 
 def screen_coords(x, y):
     return (x * TILE_SIZE, y * TILE_SIZE)
