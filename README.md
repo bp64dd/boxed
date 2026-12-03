@@ -8,7 +8,7 @@ _Boxed_ is a little topdown puzzle game where you control Boxy, a box collector,
 If you don't want to install Python on your PC to play _Boxed_, you can download the Precompiled Builds from the [Releases Tab](https://github.com/bp64dd/boxed/releases/latest) or from [itch.io](https://heyflame.itch.io/boxed). To run these builds, extract the archive and run the executable. These builds also come with the level editor.
 
 ### Run from Source
-First of all, download the latest stable release from the _Releases_ tab and make sure that Python 3 is installed on your computer. To install it, head over to the [_Python Website_](https://www.python.org).
+First of all, download the latest stable release from the _Releases_ tab and make sure that Python 3 is installed on your computer. To install it, head over to the [_Python Website_](https://www.python.org). Lastly, download the latest Source Code from the [Releases Tab](https://github.com/bp64dd/boxed/releases/latest)
 
 To run _Boxed_, you need to install Pygame CE by typing in a terminal window `pip install pygame-ce`, or `pip3 install pygame-ce` if you're using a Mac or a Linux system.
 
